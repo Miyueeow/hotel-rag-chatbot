@@ -1,0 +1,54 @@
+[
+  {
+    "id": "booking_process",
+    "content": "Guests can book Hotel H2O directly online through the Manila Ocean Park website by selecting check-in and check-out dates, then browsing available room categories and ongoing promos before completing the reservation."
+  },
+  {
+    "id": "cancellation_policy",
+    "content": "Cancellations or modifications must be made at least 5 days before the check-in date to avoid a penalty equivalent to one night's stay. Any cancellation or modification request must go through the hotel's Reservation Office."
+  },
+  {
+    "id": "no_show_policy",
+    "content": "If a guest does not show up for their reservation, the credit card on file will be charged for the full stay. For non-guaranteed reservations, rooms are only held until 2:00 PM on the arrival date; payment for these is made upon arrival, and failure to arrive results in automatic cancellation."
+  },
+  {
+    "id": "check_in_check_out",
+    "content": "Guests should check the hotel's current check-in and check-out times directly, as these can vary. A government-issued photo ID, such as a passport, is required at check-in."
+  },
+  {
+    "id": "incidental_deposit",
+    "content": "An incidental cash deposit (around PHP 3,000) is collected at check-in to cover any additional charges during the stay. If no extra charges are incurred, the full deposit is refunded at check-out."
+  },
+  {
+    "id": "guests_and_minors",
+    "content": "Minors aged 17 and below must be accompanied by an adult guest. Reservation and occupancy rules should be confirmed directly with the hotel for specific room types."
+  },
+  {
+    "id": "amenities",
+    "content": "Hotel H2O is an aquarium-themed hotel overlooking Manila Bay, featuring an outdoor pool, free Wi-Fi, and free parking. Rooms include a flat-screen cable TV, a personal safe, and a minibar, with select rooms featuring wall-to-wall aquarium walls."
+  },
+  {
+    "id": "dining_and_spa",
+    "content": "The hotel offers on-site dining at Makan Makan Asian Food Village, serving Southeast Asian dishes, along with the White Moon Bar for evening drinks and live DJ music. Zenyu Spa offers massage services and a fish spa experience."
+  },
+  {
+    "id": "location",
+    "content": "Hotel H2O is located near Manila Bay, about one kilometer from Manila Cathedral and Palacio del Gobernador, and roughly a 30-minute drive from Ninoy Aquino International Airport."
+  },
+  {
+    "id": "manila_ocean_park_tickets",
+    "content": "Guests can purchase Manila Ocean Park tickets separately online or at the park's ticketing counter, with rates varying depending on ongoing promos and packages. The park is generally open daily, though hours may be adjusted based on weather or operational conditions."
+  },
+  {
+    "id": "liability_and_safety",
+    "content": "Hotel H2O states it is not responsible for accidents, damages, injuries, or losses occurring inside hotel rooms, and encourages guests to take reasonable precautions to protect their personal belongings and safety during their stay."
+  },
+  {
+    "id": "privacy_policy",
+    "content": "Hotel H2O collects personal information solely to facilitate bookings, confirm transactions, and reconcile invoices. Guests can review the hotel's full privacy statement for details on how their data is handled."
+  },
+  {
+    "id": "rate_match",
+    "content": "If a guest finds a lower publicly available rate for Hotel H2O on another website, they are encouraged to contact the hotel's customer service team directly through the official contact channel to inquire further."
+  }
+]

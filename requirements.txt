@@ -1,0 +1,6 @@
+groq
+sentence-transformers
+numpy
+streamlit
+anthropic
+openai
